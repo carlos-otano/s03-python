@@ -1,0 +1,20 @@
+[
+  {
+    "numero": "SA-001",
+    "cliente": "Talleres Iruña",
+    "importe": 1250.75,
+    "estado": "REVISAR"
+  },
+  {
+    "numero": "SA-003",
+    "cliente": "Clínica Ficticia Txantrea",
+    "importe": 4980.1,
+    "estado": "REVISAR"
+  },
+  {
+    "numero": "SA-005",
+    "cliente": "Talleres Iruña",
+    "importe": 1000.0,
+    "estado": "OK"
+  }
+]
