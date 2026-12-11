@@ -1,0 +1,6 @@
+SA-001 | Talleres Iruña | 1250.75 € | REVISAR
+SA-002 | Bar Txoko | 320.00 € | OK
+SA-003 | Clínica Ficticia Txantrea | 4980.10 € | REVISAR
+SA-004 | Panadería Ezkaba | 89.90 € | PEQUEÑA
+SA-005 | Talleres Iruña | 1000.00 € | OK
+TOTAL: 7640.75 €
