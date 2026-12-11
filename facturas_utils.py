@@ -1,4 +1,8 @@
 def convertir_importe(texto):
+    if not isinstance(texto, str):
+        raise TypeError(
+            f"El importe debe ser una cadena de texto, recibí {type(texto).__name__}"
+        )
     importe_limpio = texto.replace(".", "")
     importe_valor = float(importe_limpio.replace(",", "."))
     return importe_valor
