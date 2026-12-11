@@ -18,3 +18,7 @@ with open("datos/facturas_sucias.csv", encoding="utf-8-sig", newline="") as f:
         print(f"{fila['numero']} | {fila['cliente']} | {importe:.2f} € | {estado}")
     print(f"TOTAL: {total_facturado:.2f} €")
     print(f"Filas descartadas: {n_descartadas}")
+
+    print(convertir_importe("1250.75"))
+    print("1250.75".split("."))
+    print("12.345.678,9".split(",")[0].split("."))
